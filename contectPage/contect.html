@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav class="nav-bar">
+      <div class="nav-hamburger">
+        <img src="../assets/hamburger.svg" alt="" height="40px" />
+      </div>
+      <div class="nav-logo">
+        <a href="../index.html">
+          <img src="../mainLogo.png" height="40px" alt="Aj.Rides" />
+        </a>
+      </div>
+      <div class="nav-list">
+        <a href="../index.html" class="nav-list-text">Home</a>
+        <a href="../aboutPage/about.html" class="nav-list-text">About</a>
+        <a href="../carsPages/Cars.html" class="nav-list-text">Buy</a>
+        <a href="../servicesPage/services.html" class="nav-list-text"
+          >Services</a
+        >
+        <a href="/contectPage/contect.html" class="nav-list-text active"
+          >Contact</a
+        >
+        <button class="nav-login-btn">
+          <a
+            href="../loginPage/login.html"
+            style="text-decoration: none; color: white"
+            >Log in / Sign up</a
+          >
+        </button>
+      </div>
+    </nav>
+
+    <!-- hero section -->
+    <div class="hero-section">
+      <div class="hero-inner">
+        <h1 class="hero-title">We're Here<br /><span>To Help</span></h1>
+        <p class="hero-sub">
+          Reach out for sales, service, or anything in between.
+        </p>
+      </div>
+    </div>
+
+    <!-- contact sec -->
+    <div class="contact-main">
+      <!-- info side -->
+      <div class="contact-info">
+        <span class="section-tag">Contact Info</span>
+
+        <div class="social-row">
+          <a href="https://www.facebook.com/" class="social-btn">Facebook</a>
+          <a href="https://www.instagram.com/" class="social-btn">Instagram</a>
+          <a href="https://x.com/" class="social-btn">X / Twitter</a>
+        </div>
+      </div>
+
+      <!-- form side -->
+      <div class="contact-form">
+        <span class="section-tag">Send a Message</span>
+
+        <div class="form-input">
+          <label>Your Name</label>
+          <input type="text" id="inp-name" placeholder="name" required />
+        </div>
+
+        <div class="form-input">
+          <label>Email Address</label>
+          <input type="email" id="inp-email" placeholder="Email" required />
+        </div>
+
+        <div class="form-input">
+          <label>Phone Number</label>
+          <input
+            type="number"
+            id="inp-phone"
+            placeholder="+91 Number"
+            required
+          />
+        </div>
+
+        <div class="form-input">
+          <label>Subject</label>
+          <select id="inp-subject">
+            <option value="">Select a subject</option>
+            <option>Car Sales Enquiry</option>
+            <option>Service Booking</option>
+            <option>General Support</option>
+            <option>Insurance Help</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-input">
+          <label>Message</label>
+          <textarea
+            id="inp-message"
+            rows="5"
+            placeholder="Write your message here..."
+          ></textarea>
+        </div>
+
+        <button class="submit-btn" id="submit-btn">Send Message</button>
+        <p class="form-note" id="form-note"></p>
+      </div>
+    </div>
+
+    <!-- map -->
+    <div class="map-section">
+      <div class="map-label">
+        <span>Our Location</span>
+
+        <p>123, Auto Hub Road, Hyderabad, Telangana — 500032</p>
+      </div>
+      <div class="map-box">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.9!2d78.4867!3d17.3850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzA2LjAiTiA3OMKwMjknMTIuMiJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+          width="100%"
+          height="100%"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-section">
+      <footer class="footer-section">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <div class="footer-logo-text">Aj.Rides</div>
+            <p class="footer-tagline">
+              We take care of your cars like our own. Fast, reliable service to
+              keep you moving, every mile of the way.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/" class="footer-social-icon"
+                >f</a
+              >
+              <a href="https://www.instagram.com/" class="footer-social-icon"
+                >in</a
+              >
+              <a href="https://x.com/" class="footer-social-icon">X</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Company</h4>
+            <ul>
+              <li><a href="../aboutPage/about.html">About</a></li>
+              <li><a href="https://www.thesupercarblog.com/">Blogs</a></li>
+              <li><a href="https://www.indiatoday.in/auto">Press</a></li>
+              <li><a href="/contectPage/contect.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Services</h4>
+            <ul>
+              <li><a href="../carsPages/Cars.html">Car Sales</a></li>
+              <li><a href="../servicesPage/services.html">Car Servicing</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Support</h4>
+            <ul>
+              <li><a href="">Help line</a></li>
+              <li><a href="">+91 7894456787</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2025 Aj. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Use</a>
+            <a href="">Cookies</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="contact.js"></script>
+  </body>
+</html>

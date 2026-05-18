@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buy</title>
+
+    <link rel="stylesheet" href="cars.css" />
+  </head>
+  <body>
+    <div class="main-div">
+      <div class="nav-bar-of-cas">
+        <div class="nav-hamburger">
+          <img src="../assets/hamburger.svg" alt="" height="70%" />
+        </div>
+        <div class="nav-logo">
+          <img src="./mainLogo.png" height="100%" alt="" />
+        </div>
+        <div class="nav-list">
+          <a href="../index.html" class="nav-list-text">Home</a>
+          <a href="../aboutPage/about.html" class="nav-list-text">About</a>
+          <a href="/carsPages/Cars.html" class="nav-list-text buy">buy</a>
+          <a href="../servicesPage/services.html" class="nav-list-text"
+            >Service</a
+          >
+          <a href="../contectPage/contect.html" class="nav-list-text"
+            >Contact</a
+          >
+          <button class="nav-login-btn">
+            <a
+              href="../loginPage/login.html"
+              style="text-decoration: none; color: white"
+              >Log in / Sign up</a
+            >
+          </button>
+        </div>
+      </div>
+
+      <div class="video-of-bg1">
+        <video autoplay muted loop id="bg-video">
+          <source src="./carsPagesAsset/carsBgVideo1.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+    </div>
+
+    <!-- cards by js -->
+    <div class="filter-section text-f">
+      <div class="filter-div text-f"><p>FILTER →</p></div>
+      <div class="filert-brand text-f">
+        BRAND:<input type="text" placeholder="ENTER BRAND" />
+      </div>
+      <div class="filert-select text-f">
+        <select name="MODEL" id="" class="text-f">
+          <option value="MODELS" class="filert-opst text-f">MODELS</option>
+          <option value="SUV" class="filert-opst text-f">SUV</option>
+          <option value="SEDAN" class="filert-opst text-f">SEDAN</option>
+          <option value="COUPE" class="filert-opst text-f">COUPE/SPORT</option>
+          <option value="HATCHBACK" class="filert-opst text-f">
+            HATCHBACK
+          </option>
+        </select>
+      </div>
+      <div class="filter-rang text-f">
+        <label>RS: <span id="speedValue">50</span></label>
+        <input type="range" min="0" max="54000000" value="54000000" />
+      </div>
+    </div>
+
+    <!-- js code -->
+    <div class="main-div-of-cars-card" id="cars-cards"></div>
+
+    <!-- footer -->
+
+    <div class="footer-section">
+      <footer class="footer-section">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <div class="footer-logo-text">Aj.Rides</div>
+            <p class="footer-tagline">
+              We take care of your cars like our own. Fast, reliable service to
+              keep you moving, every mile of the way.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/" class="footer-social-icon"
+                >f</a
+              >
+              <a href="https://www.instagram.com/" class="footer-social-icon"
+                >in</a
+              >
+              <a href="https://x.com/" class="footer-social-icon">X</a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Company</h4>
+            <ul>
+              <li><a href="../aboutPage/about.html">About</a></li>
+              <li><a href="https://www.thesupercarblog.com/">Blogs</a></li>
+              <li><a href="https://www.indiatoday.in/auto">Press</a></li>
+              <li><a href="../contectPage/contect.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Services</h4>
+            <ul>
+              <li><a href="../carsPages/Cars.html">Car Sales</a></li>
+              <li><a href="../servicesPage/services.html">Car Servicing</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Support</h4>
+            <ul>
+              <li><a href="">Help line</a></li>
+              <li><a href="">+91 7894456787</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2025 Aj. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Use</a>
+            <a href="">Cookies</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./cars.js"></script>
+  </body>
+</html>

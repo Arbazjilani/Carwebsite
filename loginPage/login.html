@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Register</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <nav class="nav-bar">
+      <div class="nav-hamburger">
+        <img src="../assets/hamburger.svg" alt="" height="40px" />
+      </div>
+      <div class="nav-logo">
+        <a href="../index.html">
+          <img src="../mainLogo.png" height="60px" alt="" />
+        </a>
+      </div>
+      <div class="nav-list">
+        <a href="../index.html" class="nav-list-text">Home</a>
+        <a href="../aboutPage/about.html" class="nav-list-text">About</a>
+        <a href="../carsPages/Cars.html" class="nav-list-text">Buy</a>
+        <a href="../servicesPage/services.html" class="nav-list-text"
+          >Services</a
+        >
+        <a href="../contactPage/contact.html" class="nav-list-text">Contact</a>
+      </div>
+    </nav>
+
+    <!-- MAIN -->
+    <div class="main-wrapper">
+      <!-- LOGIN BOX -->
+      <div class="log-box">
+        <h2 class="log-title">Log In</h2>
+        <p class="log-sub">Welcome back to Aj.Rides</p>
+
+        <div class="log-input">
+          <label>Email</label>
+          <input type="email" placeholder="Email" />
+        </div>
+
+        <div class="log-input">
+          <label>Password</label>
+          <input type="password" placeholder="password" />
+        </div>
+
+        <a href="#" class="forgot-link">Forgot password?</a>
+
+        <button class="btn">
+          <a href="../index.html" style="text-decoration: none; color: white"
+            >log In</a
+          >
+        </button>
+
+        <p class="switch-text">
+          Don't have an account? <a href="#register">Register</a>
+        </p>
+      </div>
+
+      <div class="reg-box" id="register">
+        <h2 class="reg-title">Register</h2>
+        <p class="reg-sub">Create your Aj.Rides account</p>
+
+        <div class="reg-input">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your full name" />
+        </div>
+
+        <div class="reg-input">
+          <label>Email</label>
+          <input type="email" placeholder="Email" />
+        </div>
+
+        <div class="reg-input">
+          <label>Password</label>
+          <input type="password" placeholder="Create a password" />
+        </div>
+
+        <div class="reg-input">
+          <label>Confirm Password</label>
+          <input type="password" placeholder="Repeat your password" />
+        </div>
+
+        <button class="btn">Create Account</button>
+
+        <p class="switch-text">
+          Already have an account? <a href="#top">Log In</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- FOOTER STRIP -->
+    <div class="footer-strip">
+      <p>© 2025 AutoLux. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="">Privacy Policy</a>
+        <a href="">Terms of Use</a>
+      </div>
+    </div>
+  </body>
+</html>
